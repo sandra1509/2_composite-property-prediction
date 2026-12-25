@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+openpyxl
+tensorflow
+xgboost
+lightgbm
+protobuf<6.0
